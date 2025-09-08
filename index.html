@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Healthy Life — Minimal Sport & Wellness</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="images/logo.png" />
+</head>
+<body>
+  <!-- Прогресс-бар прокрутки -->
+  <div id="scrollbar"></div>
+  <div class="background" aria-hidden="true"></div>
+
+  <!-- Шапка -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="На главную">
+        <img src="images/фото9.jpg" alt="Logo" width="48" height="48" />
+        <span>Healthy <b>Life</b></span>
+      </a>
+
+      <!-- Центрированное меню -->
+      <nav class="navbar" aria-label="Главное меню">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#nutrition">Nutrition</a></li>
+          <li><a href="#workouts">Workouts</a></li>
+          <li><a href="#wellness">Wellness</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contacts">Contacts</a></li>
+        </ul>
+      </nav>
+
+      <!-- Блок действий справа (можно добавить ссылку/кнопку) -->
+      <div class="header-actions">
+        <a class="btn ghost" href="" target="_blank" rel="noopener">TG</a>
+        <button class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Мобильное меню -->
+    <nav id="mobileMenu" class="mobile-menu" aria-label="Мобильное меню">
+      <a href="#about">About</a>
+      <a href="#nutrition">Nutrition</a>
+      <a href="#workouts">Workouts</a>
+      <a href="#wellness">Wellness</a>
+      <a href="#blog">Blog</a>
+      <a href="#contacts">Contacts</a>
+    </nav>
+  </header>
+  
+  <!-- HERO -->
+  <main id="top">
+    <section class="section hero">
+      <div class="hero-inner glass fade-in">
+        <p class="kicker">.00 / INTRO</p>
+        <h1 class="display typing">
+          Minimal. <span class="outline">Powerful.</span><br> Be more Healthy.
+        </h1>
+        <p class="sub">Design-driven health & sports. Simple interface, strong habits.</p>
+        <div class="cta-row">
+          <a href="#nutrition" class="btn primary">Explore Nutrition</a>
+          <a href="https://style.rbc.ru/health/601c3aad9a79473506f6a910" target="_blank" rel="noopener" class="btn link">Read on Healthline →</a>
+        </div>
+      </div>
+
+      <!-- Горизонтальная бегущая строка -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>AI-assisted training</span>
+          <span>Form & technique</span>
+          <span>Personalized plans</span>
+          <span>Mindful wellness</span>
+          <span>Daily movement</span>
+          <span>Sleep hygiene</span>
+          <span>AI-assisted training</span>
+          <span>Form & technique</span>
+          <span>Personalized plans</span>
+          <span>Mindful wellness</span>
+          <span>Daily movement</span>
+          <span>Sleep hygiene</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container grid-2">
+        <div class="col fade-in">
+          <p class="kicker">.01 / ABOUT</p>
+          <h2 class="headline">We design<span class="outline"> healthy </span>habits.</h2>
+          <p class="lead">
+            Практичные советы, минималистичный интерфейс, максимум пользы. Узнайте, как
+            питание, тренировки и ментальное здоровье собираются в единую систему.
+          </p>
+          <div class="actions">
+            <a class="btn ghost" href="https://www.who.int/ru/news-room/fact-sheets/detail/healthy-diet" target="_blank" rel="noopener">WHO — Healthy diet</a>
+          </div>
+        </div>
+        <div class="col fade-in">
+          <div class="card tilt glass">
+            <img src="images/фото11.jpg" alt="Wellness" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NUTRITION -->
+    <section id="nutrition" class="section alt">
+      <div class="container grid-2">
+        <div class="col fade-in">
+          <p class="kicker">.02 / NUTRITION</p>
+          <h2 class="headline">Clean fuel for performance.</h2>
+          <p class="lead">Сбалансированное питание, вода и микронутриенты. Простая система — стабильный прогресс.</p>
+          <ul class="bullets">
+            <li>🍎 50–60% тарелки — овощи/фрукты</li>
+            <li>💧 30–35 мл воды на 1 кг веса</li>
+            <li>🍳 Белок в каждом приёме пищи</li>
+          </ul>
+          <a class="btn primary" href="https://zdoroveprosto.ru/stati/chto-takoe-sbalansirovannoe-pitanie-osnovy-zdorovogo-obraza-zhizni" target="_blank" rel="noopener">Hydration guide</a>
+        </div>
+        <div class="col fade-in">
+          <div class="card tilt">
+            <img src="images/фото4.jpg" alt="Healthy food" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKOUTS -->
+    <section id="workouts" class="section">
+      <div class="container">
+        <p class="kicker center">.03 / WORKOUTS</p>
+        <h2 class="headline center">Move daily. <span class="outline">Recover smart.</span></h2>
+
+        <div class="cards">
+          <article class="card tilt glass fade-in">
+            <img src="images/фото6.jpg" alt="Cardio" />
+            <h3>Cardio</h3>
+            <p>Бег, ходьба, велосипед. 3–5 раз в неделю.</p>
+            <a href="https://www.runnersworld.com/" target="_blank" rel="noopener" class="btn link">Runner’s World →</a>
+          </article>
+
+          <article class="card tilt glass fade-in">
+            <img src="images/фото5.jpg" alt="Strength" />
+            <h3>Strength</h3>
+            <p>Базовые силовые в 2–3 подхода. Прогрессия нагрузки.</p>
+            <a href="https://www.muscleandstrength.com/workouts" target="_blank" rel="noopener" class="btn link">Programs →</a>
+          </article>
+
+          <article class="card tilt glass fade-in">
+            <img src="images/фото8.jpg" alt="Mobility" />
+            <h3>Mobility</h3>
+            <p>Растяжка, йога, дыхание. Ежедневно 10–15 мин.</p>
+            <a href="https://www.yogajournal.com/" target="_blank" rel="noopener" class="btn link">Yoga Journal →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WELLNESS -->
+    <section id="wellness" class="section alt">
+      <div class="container grid-2">
+        <div class="col fade-in">
+          <p class="kicker">.04 / WELLNESS</p>
+          <h2 class="headline">Mind, sleep & stress.</h2>
+          <p class="lead">Мягкие практики для нервной системы: дыхание, медитация, цифровой детокс и режим сна.</p>
+          <a class="btn ghost" href="https://www.sleepfoundation.org/" target="_blank" rel="noopener">Sleep Foundation</a>
+        </div>
+        <div class="col fade-in">
+          <div class="card tilt">
+            <img src="images/фото2.jpg" alt="Calm" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG -->
+    <section id="blog" class="section">
+      <div class="container">
+        <p class="kicker center">.05 / BLOG</p>
+        <h2 class="headline center">Insights & daily tips.</h2>
+
+        <div class="blog-grid">
+          <article class="post fade-in tilt">
+            <img src="images/фото3.jpg" alt="Morning routine" />
+            <h3>Morning Routine</h3>
+            <p>Как начать день с энергии: вода, свет, движение.</p>
+            <a href="https://to-be-better.ru/stati/kak-pravilno-nachat-den-energeticheskaya-praktika-dlya-bodrosti-i-horoshego-nastroeniya" class="btn link">Читать →</a>
+          </article>
+          <article class="post fade-in tilt">
+            <img src="images/фото7.jpg" alt="Superfoods" />
+            <h3>Top 10 Superfoods</h3>
+            <p>Продукты, которые усиливают иммунитет.</p>
+            <a href="https://elementaree.ru/blog/kakie-produkty-povyshayut-immunitet" class="btn link">Читать →</a>
+          </article>
+          <article class="post fade-in tilt">
+            <img src="images/фото10.jpg" alt="Evening wind-down" />
+            <h3>Evening Wind-Down</h3>
+            <p>Как плавно «выключать» мозг перед сном.</p>
+            <a href="https://medportal.grodnouzo.gov.by/poleznaia-informaciia/jit-zdorovo-profilaktika-stressov/document-83213.html" class="btn link">Читать →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section id="contacts" class="section alt">
+      <div class="container narrow fade-in">
+        <p class="kicker center">.06 / CONTACTS</p>
+        <h2 class="headline center">Reach out.</h2>
+        <form class="contact-form">
+          <input type="text" placeholder="Ваше имя" required />
+          <input type="email" placeholder="E-mail" required />
+          <textarea placeholder="Сообщение" rows="4"></textarea>
+          <button type="submit" class="btn primary">Отправить</button>
+        </form>
+        <p class="muted center">Telegram: <a href="" target="_blank" rel="noopener">Написать</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container spread">
+      <p>© 2025 Healthy Life</p>
+      <p class="muted">Ссылки на источники: 
+        <a href="https://www.healthline.com/nutrition" target="_blank" rel="noopener">Healthline</a>,
+        <a href="https://www.who.int/ru" target="_blank" rel="noopener">WHO</a>,
+        <a href="https://www.sleepfoundation.org/" target="_blank" rel="noopener">Sleep Foundation</a>
+      </p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
